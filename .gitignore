@@ -1,0 +1,73 @@
+# ─────────────────────────────────────────────────────────
+# HypeCast — git ignore rules
+# Anything matching here NEVER goes to the public repo.
+# ─────────────────────────────────────────────────────────
+
+# Environment & secrets
+.env
+.env.local
+.env.production
+.env.*.local
+*.env
+secrets.json
+secrets/
+*.key
+*.pem
+**/keypair.json
+**/treasury.json
+**/deployer.json
+EXECUTOR_WALLET_KEY*
+POST_LAUNCH_PROMPT.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+*.log
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+.vercel/
+*.tsbuildinfo
+.npm/
+.eslintcache
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.history/
+
+# Database
+*.sqlite
+*.db
+postgres-data/
+pgdata/
+
+# Generated launch assets (keep source, ignore output)
+hypecast-launch/*.png
+hypecast-launch/POST_LAUNCH_PROMPT.md
+hypecast-launch/EXECUTOR_WALLET_KEY.txt
+hypecast-launch/treasury.json
+
+# Logs & temp
+*.log
+tmp/
+temp/
+.DS_Store
